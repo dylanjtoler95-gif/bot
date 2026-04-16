@@ -1,0 +1,140 @@
+[
+  {
+    "ts": "2026-04-15T04:58:52.561044+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.908"
+  },
+  {
+    "ts": "2026-04-15T05:34:58.210208+00:00",
+    "inst": "MES",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.846"
+  },
+  {
+    "ts": "2026-04-15T07:48:36.162728+00:00",
+    "inst": "MBT",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.895"
+  },
+  {
+    "ts": "2026-04-15T09:07:57.477394+00:00",
+    "inst": "MBT",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.904"
+  },
+  {
+    "ts": "2026-04-15T11:50:37.551798+00:00",
+    "inst": "MBT",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.869"
+  },
+  {
+    "ts": "2026-04-15T11:52:49.149274+00:00",
+    "inst": "MBT",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.869"
+  },
+  {
+    "ts": "2026-04-15T14:21:51.641594+00:00",
+    "inst": "MBT",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.860"
+  },
+  {
+    "ts": "2026-04-15T23:46:29.227480+00:00",
+    "inst": "MES",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.863"
+  },
+  {
+    "ts": "2026-04-16T00:09:34.686665+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.901"
+  },
+  {
+    "ts": "2026-04-16T00:36:05.167277+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "SHORT conf=0.470"
+  },
+  {
+    "ts": "2026-04-16T00:36:05.266387+00:00",
+    "inst": "MGC",
+    "event": "FORCE_RETRAIN",
+    "detail": "Consecutive losses triggered retrain"
+  },
+  {
+    "ts": "2026-04-16T00:36:18.192632+00:00",
+    "inst": "MES",
+    "event": "TRADE_LOSS",
+    "detail": "SHORT conf=0.470"
+  },
+  {
+    "ts": "2026-04-16T00:44:06.418596+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.901"
+  },
+  {
+    "ts": "2026-04-16T00:44:06.509702+00:00",
+    "inst": "MGC",
+    "event": "FORCE_RETRAIN",
+    "detail": "Consecutive losses triggered retrain"
+  },
+  {
+    "ts": "2026-04-16T01:36:53.617615+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.904"
+  },
+  {
+    "ts": "2026-04-16T01:36:53.685170+00:00",
+    "inst": "MGC",
+    "event": "FORCE_RETRAIN",
+    "detail": "Consecutive losses triggered retrain"
+  },
+  {
+    "ts": "2026-04-16T01:48:03.383669+00:00",
+    "inst": "MGC",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.914"
+  },
+  {
+    "ts": "2026-04-16T01:48:03.408761+00:00",
+    "inst": "MGC",
+    "event": "FORCE_RETRAIN",
+    "detail": "Consecutive losses triggered retrain"
+  },
+  {
+    "ts": "2026-04-16T01:57:04.895759+00:00",
+    "inst": "MGC",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.914"
+  },
+  {
+    "ts": "2026-04-16T02:48:16.187191+00:00",
+    "inst": "MBT",
+    "event": "TRADE_LOSS",
+    "detail": "LONG conf=0.894"
+  },
+  {
+    "ts": "2026-04-16T17:43:46.327964+00:00",
+    "inst": "MES",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.935"
+  },
+  {
+    "ts": "2026-04-16T18:00:31.364544+00:00",
+    "inst": "MGC",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.873"
+  },
+  {
+    "ts": "2026-04-16T18:07:08.527764+00:00",
+    "inst": "MBT",
+    "event": "TRADE_WIN",
+    "detail": "LONG conf=0.642"
+  }
+]

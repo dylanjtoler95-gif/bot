@@ -1,0 +1,436 @@
+2026-04-16 11:11:13,602 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:11:13,603 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:11:13,603 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:12:09,224 | INFO    | [MBT] Coinbase: 24500 bars fetched
+2026-04-16 11:12:09,283 | INFO    | [MBT] Labels: long=33.5% short=31.8% flat=34.7%  target=0.0300%  lookahead=3 bars
+2026-04-16 11:12:09,284 | INFO    | [MBT] Ambiguous two-sided moves treated as FLAT: 6438
+2026-04-16 11:12:09,286 | INFO    | [MBT] Training on 24480 samples  long=33.5% short=31.8% flat=34.7%
+2026-04-16 11:12:12,813 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.909     0.827     0.866      2340
+           0      0.719     0.808     0.761      2049
+           1      0.922     0.908     0.915      2955
+
+    accuracy                          0.854      7344
+   macro avg      0.850     0.848     0.847      7344
+weighted avg      0.861     0.854     0.856      7344
+
+2026-04-16 11:12:13,122 | INFO    | High-confidence directional calls: 4809  WR=92.6%
+2026-04-16 11:12:13,442 | INFO    | Model saved -> model_mbt.pkl
+2026-04-16 11:12:13,443 | INFO    | [MBT] Done.
+2026-04-16 11:12:13,443 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:12:13,445 | INFO    | [MGC] Trying Yahoo 5m 180d...
+2026-04-16 11:12:13,978 | ERROR   | $GC=F: possibly delisted; no price data found  (period=180d) (Yahoo error = "5m data not available for startTime=1760811134 and endTime=1776363134. The requested range must be within the last 60 days.")
+2026-04-16 11:12:14,342 | ERROR   | $MGC=F: possibly delisted; no price data found  (period=180d) (Yahoo error = "5m data not available for startTime=1760811135 and endTime=1776363135. The requested range must be within the last 60 days.")
+2026-04-16 11:12:14,343 | WARNING | [MGC] 5m/180d failed: All tickers failed for GC=F: None
+2026-04-16 11:12:14,344 | INFO    | [MGC] Trying Yahoo 15m 365d...
+2026-04-16 11:12:14,546 | ERROR   | $GC=F: possibly delisted; no price data found  (period=365d) (Yahoo error = "15m data not available for startTime=1744827135 and endTime=1776363135. The requested range must be within the last 60 days.")
+2026-04-16 11:12:14,761 | ERROR   | $MGC=F: possibly delisted; no price data found  (period=365d) (Yahoo error = "15m data not available for startTime=1744827135 and endTime=1776363135. The requested range must be within the last 60 days.")
+2026-04-16 11:12:14,762 | WARNING | [MGC] 15m/365d failed: All tickers failed for GC=F: None
+2026-04-16 11:12:14,763 | INFO    | [MGC] Trying Yahoo 1h 730d...
+2026-04-16 11:12:15,080 | INFO    | [MGC] Got 13731 bars (1h)
+2026-04-16 11:12:15,120 | INFO    | [MGC] Labels: long=5.9% short=5.7% flat=88.4%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:12:15,120 | INFO    | [MGC] Ambiguous two-sided moves treated as FLAT: 12120
+2026-04-16 11:12:15,121 | WARNING | [MGC] LONG label rate 5.9% is low - model may under-trade longs
+2026-04-16 11:12:15,122 | WARNING | [MGC] SHORT label rate 5.7% is low - model may under-trade shorts
+2026-04-16 11:12:15,123 | INFO    | [MGC] Training on 13711 samples  long=5.9% short=5.7% flat=88.4%
+2026-04-16 11:12:18,055 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.000     0.000     0.000       153
+           0      0.919     1.000     0.958      3779
+           1      0.000     0.000     0.000       182
+
+    accuracy                          0.919      4114
+   macro avg      0.306     0.333     0.319      4114
+weighted avg      0.844     0.919     0.880      4114
+
+2026-04-16 11:12:18,608 | INFO    | Model saved -> model_mgc.pkl
+2026-04-16 11:12:18,611 | INFO    | [MGC] Done.
+2026-04-16 11:12:18,611 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:12:18,612 | INFO    | [MES] Trying Yahoo 5m 180d...
+2026-04-16 11:12:18,818 | ERROR   | $MES=F: possibly delisted; no price data found  (period=180d) (Yahoo error = "5m data not available for startTime=1760811139 and endTime=1776363139. The requested range must be within the last 60 days.")
+2026-04-16 11:12:19,024 | ERROR   | $ES=F: possibly delisted; no price data found  (period=180d) (Yahoo error = "5m data not available for startTime=1760811139 and endTime=1776363139. The requested range must be within the last 60 days.")
+2026-04-16 11:12:19,025 | WARNING | [MES] 5m/180d failed: All tickers failed for MES=F: None
+2026-04-16 11:12:19,025 | INFO    | [MES] Trying Yahoo 15m 365d...
+2026-04-16 11:12:19,225 | ERROR   | $MES=F: possibly delisted; no price data found  (period=365d) (Yahoo error = "15m data not available for startTime=1744827139 and endTime=1776363139. The requested range must be within the last 60 days.")
+2026-04-16 11:12:19,414 | ERROR   | $ES=F: possibly delisted; no price data found  (period=365d) (Yahoo error = "15m data not available for startTime=1744827140 and endTime=1776363140. The requested range must be within the last 60 days.")
+2026-04-16 11:12:19,415 | WARNING | [MES] 15m/365d failed: All tickers failed for MES=F: None
+2026-04-16 11:12:19,416 | INFO    | [MES] Trying Yahoo 1h 730d...
+2026-04-16 11:12:19,775 | INFO    | [MES] Got 13725 bars (1h)
+2026-04-16 11:12:19,811 | INFO    | [MES] Labels: long=4.0% short=3.2% flat=92.8%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:12:19,811 | INFO    | [MES] Ambiguous two-sided moves treated as FLAT: 12724
+2026-04-16 11:12:19,812 | WARNING | [MES] LONG label rate 4.0% is low - model may under-trade longs
+2026-04-16 11:12:19,813 | WARNING | [MES] SHORT label rate 3.2% is low - model may under-trade shorts
+2026-04-16 11:12:19,814 | INFO    | [MES] Training on 13705 samples  long=4.0% short=3.2% flat=92.8%
+2026-04-16 11:12:22,756 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.000     0.000     0.000       115
+           0      0.932     1.000     0.965      3834
+           1      0.000     0.000     0.000       163
+
+    accuracy                          0.932      4112
+   macro avg      0.311     0.333     0.322      4112
+weighted avg      0.869     0.932     0.900      4112
+
+2026-04-16 11:12:23,342 | INFO    | Model saved -> model_mes.pkl
+2026-04-16 11:12:23,344 | INFO    | [MES] Done.
+2026-04-16 11:12:23,345 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:16:17,984 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:16:17,985 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:16:17,985 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:17:12,285 | INFO    | [MBT] Coinbase: 24500 bars fetched
+2026-04-16 11:17:12,394 | INFO    | [MBT] Labels: long=33.3% short=32.1% flat=34.6%  target=0.0300%  lookahead=3 bars
+2026-04-16 11:17:12,396 | INFO    | [MBT] Ambiguous two-sided moves treated as FLAT: 6512
+2026-04-16 11:17:12,404 | INFO    | [MBT] Training on 24480 samples  long=33.3% short=32.1% flat=34.6%
+2026-04-16 11:17:15,820 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.913     0.841     0.876      2481
+           0      0.711     0.766     0.737      2116
+           1      0.883     0.893     0.888      2747
+
+    accuracy                          0.839      7344
+   macro avg      0.836     0.833     0.834      7344
+weighted avg      0.844     0.839     0.840      7344
+
+2026-04-16 11:17:16,073 | INFO    | High-confidence directional calls: 4822  WR=92.3%
+2026-04-16 11:17:16,428 | INFO    | Model saved -> model_mbt.pkl
+2026-04-16 11:17:16,428 | INFO    | [MBT] Done.
+2026-04-16 11:17:16,430 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:17:16,435 | INFO    | [MGC] Trying Yahoo 5m 60d...
+2026-04-16 11:17:17,213 | INFO    | [MGC] Got 13648 bars (5m 60d)
+2026-04-16 11:17:17,254 | INFO    | [MGC] Labels: long=11.6% short=11.3% flat=77.1%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:17:17,254 | INFO    | [MGC] Ambiguous two-sided moves treated as FLAT: 10507
+2026-04-16 11:17:17,258 | INFO    | [MGC] Training on 13628 samples  long=11.6% short=11.3% flat=77.1%
+2026-04-16 11:17:20,254 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.000     0.000     0.000       458
+           0      0.768     1.000     0.869      3139
+           1      0.000     0.000     0.000       492
+
+    accuracy                          0.768      4089
+   macro avg      0.256     0.333     0.290      4089
+weighted avg      0.589     0.768     0.667      4089
+
+2026-04-16 11:17:20,767 | INFO    | Model saved -> model_mgc.pkl
+2026-04-16 11:17:20,772 | INFO    | [MGC] Done.
+2026-04-16 11:17:20,773 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:17:20,773 | INFO    | [MES] Trying Yahoo 5m 60d...
+2026-04-16 11:17:21,129 | INFO    | [MES] Got 13699 bars (5m 60d)
+2026-04-16 11:17:21,198 | INFO    | [MES] Labels: long=7.4% short=6.6% flat=85.9%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:17:21,200 | INFO    | [MES] Ambiguous two-sided moves treated as FLAT: 11752
+2026-04-16 11:17:21,212 | WARNING | [MES] LONG label rate 7.4% is low - model may under-trade longs
+2026-04-16 11:17:21,217 | WARNING | [MES] SHORT label rate 6.6% is low - model may under-trade shorts
+2026-04-16 11:17:21,227 | INFO    | [MES] Training on 13679 samples  long=7.4% short=6.6% flat=85.9%
+2026-04-16 11:17:24,046 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.000     0.000     0.000       287
+           0      0.845     1.000     0.916      3469
+           1      0.000     0.000     0.000       348
+
+    accuracy                          0.845      4104
+   macro avg      0.282     0.333     0.305      4104
+weighted avg      0.714     0.845     0.774      4104
+
+2026-04-16 11:17:24,627 | INFO    | Model saved -> model_mes.pkl
+2026-04-16 11:17:24,631 | INFO    | [MES] Done.
+2026-04-16 11:17:24,631 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:21:39,095 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:21:39,095 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:21:39,096 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:22:30,641 | INFO    | [MBT] Coinbase: 24500 bars fetched
+2026-04-16 11:22:30,691 | ERROR   | [MBT] Training failed: float() argument must be a string or a real number, not 'Series'
+2026-04-16 11:22:30,692 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:22:30,694 | INFO    | [MGC] Trying Yahoo 5m 60d...
+2026-04-16 11:22:31,333 | INFO    | [MGC] Got 13649 bars (5m 60d)
+2026-04-16 11:22:32,200 | INFO    | [MGC] Labels: long=50.5% short=49.4% flat=0.0%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:22:32,201 | INFO    | [MGC] Two-sided paths: 10506  first-touch LONG=1198  first-touch SHORT=1193  same-bar resolved=8112  same-bar flat=3
+2026-04-16 11:22:32,204 | INFO    | [MGC] Training on 13627 samples  long=50.5% short=49.4% flat=0.0%
+2026-04-16 11:22:32,211 | ERROR   | [MGC] Training failed: Requesting 3-fold cross-validation but provided less than 3 examples for at least one class.
+2026-04-16 11:22:32,211 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:22:32,212 | INFO    | [MES] Trying Yahoo 5m 60d...
+2026-04-16 11:22:32,565 | INFO    | [MES] Got 13700 bars (5m 60d)
+2026-04-16 11:22:33,785 | INFO    | [MES] Labels: long=50.0% short=50.0% flat=0.0%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:22:33,786 | INFO    | [MES] Two-sided paths: 11751  first-touch LONG=724  first-touch SHORT=674  same-bar resolved=10349  same-bar flat=4
+2026-04-16 11:22:33,789 | INFO    | [MES] Training on 13678 samples  long=50.0% short=50.0% flat=0.0%
+2026-04-16 11:22:33,795 | ERROR   | [MES] Training failed: Requesting 3-fold cross-validation but provided less than 3 examples for at least one class.
+2026-04-16 11:22:33,795 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:26:07,216 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:26:07,217 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:26:07,218 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:27:08,301 | INFO    | [MBT] Coinbase: 350 bars fetched
+2026-04-16 11:27:08,339 | INFO    | [MBT] Labels: long=53.4% short=46.6% flat=0.0%  target=0.0300%  lookahead=3 bars
+2026-04-16 11:27:08,339 | INFO    | [MBT] Two-sided paths: 172  first-touch LONG=45  first-touch SHORT=39  same-bar resolved=88  same-bar flat=0
+2026-04-16 11:27:08,340 | INFO    | [MBT] Training on 328 samples  long=53.4% short=46.6% flat=0.0%
+2026-04-16 11:27:10,258 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.000     0.000     0.000        46
+           1      0.535     1.000     0.697        53
+
+    accuracy                          0.535        99
+   macro avg      0.268     0.500     0.349        99
+weighted avg      0.287     0.535     0.373        99
+
+2026-04-16 11:27:10,783 | INFO    | Model saved -> model_mbt.pkl
+2026-04-16 11:27:10,784 | INFO    | [MBT] Done.
+2026-04-16 11:27:10,793 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:27:10,799 | INFO    | [MGC] Trying Yahoo 5m 60d...
+2026-04-16 11:27:11,524 | INFO    | [MGC] Got 13650 bars (5m 60d)
+2026-04-16 11:27:12,696 | INFO    | [MGC] Labels: long=50.6% short=49.4% flat=0.0%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:27:12,696 | INFO    | [MGC] Two-sided paths: 10507  first-touch LONG=1198  first-touch SHORT=1193  same-bar resolved=8113  same-bar flat=3
+2026-04-16 11:27:12,704 | INFO    | [MGC] Training on 13628 samples  long=50.6% short=49.4% flat=0.0%
+2026-04-16 11:27:12,706 | WARNING | Using 2-fold sigmoid calibration due to scarce class counts: {1: 4802, -1: 4735, 0: 2}
+2026-04-16 11:27:14,295 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.512     0.155     0.238      2001
+           0      0.000     0.000     0.000         1
+           1      0.514     0.858     0.643      2087
+
+    accuracy                          0.514      4089
+   macro avg      0.342     0.338     0.294      4089
+weighted avg      0.513     0.514     0.445      4089
+
+2026-04-16 11:27:14,610 | INFO    | Model saved -> model_mgc.pkl
+2026-04-16 11:27:14,612 | INFO    | [MGC] Done.
+2026-04-16 11:27:14,613 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:27:14,615 | INFO    | [MES] Trying Yahoo 5m 60d...
+2026-04-16 11:27:14,988 | INFO    | [MES] Got 13701 bars (5m 60d)
+2026-04-16 11:27:18,721 | INFO    | [MES] Labels: long=50.0% short=50.0% flat=0.0%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:27:18,722 | INFO    | [MES] Two-sided paths: 11752  first-touch LONG=724  first-touch SHORT=674  same-bar resolved=10350  same-bar flat=4
+2026-04-16 11:27:18,724 | INFO    | [MES] Training on 13679 samples  long=50.0% short=50.0% flat=0.0%
+2026-04-16 11:27:18,727 | WARNING | Skipping probability calibration due to scarce class counts: {-1: 4823, 1: 4751, 0: 1}
+2026-04-16 11:27:20,397 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.484     0.624     0.545      2010
+           0      0.000     0.000     0.000         3
+           1      0.500     0.363     0.420      2091
+
+    accuracy                          0.490      4104
+   macro avg      0.328     0.329     0.322      4104
+weighted avg      0.492     0.490     0.481      4104
+
+2026-04-16 11:27:20,486 | INFO    | High-confidence directional calls: 82  WR=50.0%
+2026-04-16 11:27:20,578 | INFO    | Model saved -> model_mes.pkl
+2026-04-16 11:27:20,581 | INFO    | [MES] Done.
+2026-04-16 11:27:20,581 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:30:03,571 | INFO    | === PAPER MODE — Multi-Instrument Futures Bot ===
+2026-04-16 11:30:03,572 | INFO    | Instruments: ['MBT', 'MGC', 'MES']
+2026-04-16 11:30:04,212 | INFO    | Bot running. Ctrl+C to stop.
+
+2026-04-16 11:30:04,693 | INFO    | [MBT] Coinbase: 349 bars  last=74336.34
+2026-04-16 11:30:04,709 | INFO    | [MBT] Bar 1 | 18:23 UTC | close=74336.3400  ATR=69.5989  RSI=44.8  bal=$10000.00
+2026-04-16 11:30:04,710 | INFO    | [MBT] Regime: regime OK (ATR pct=21)
+2026-04-16 11:30:04,890 | INFO    | [MBT] Signal: FLAT   P(long)=0.530  P(short)=0.470  P(flat)=0.000  conf=0.530
+2026-04-16 11:30:09,046 | INFO    | [MGC] Yahoo 1m: 2229 bars  last=4811.2002
+2026-04-16 11:30:09,063 | INFO    | [MGC] Bar 1 | 18:18 UTC | close=4811.2002  ATR=2.1170  RSI=53.9  bal=$10000.00
+2026-04-16 11:30:09,064 | INFO    | [MGC] Regime: regime OK (ATR pct=8)
+2026-04-16 11:30:09,250 | INFO    | [MGC] Signal: FLAT   P(long)=0.503  P(short)=0.496  P(flat)=0.000  conf=0.503
+2026-04-16 11:30:09,409 | INFO    | [MES] Yahoo 1m: 2218 bars  last=7065.2500
+2026-04-16 11:30:09,426 | INFO    | [MES] Bar 1 | 18:19 UTC | close=7065.2500  ATR=2.8309  RSI=44.0  bal=$10000.00
+2026-04-16 11:30:09,427 | INFO    | [MES] Regime: regime OK (ATR pct=57)
+2026-04-16 11:30:09,481 | INFO    | [MES] Signal: FLAT   P(long)=0.523  P(short)=0.477  P(flat)=0.000  conf=0.523
+2026-04-16 11:31:11,913 | INFO    | [MBT] Coinbase: 349 bars  last=74336.34
+2026-04-16 11:31:11,952 | INFO    | [MBT] Bar 2 | 18:23 UTC | close=74336.3400  ATR=69.5989  RSI=44.8  bal=$10000.00
+2026-04-16 11:31:11,952 | INFO    | [MBT] Regime: regime OK (ATR pct=21)
+2026-04-16 11:31:12,144 | INFO    | [MBT] Signal: FLAT   P(long)=0.530  P(short)=0.470  P(flat)=0.000  conf=0.530
+2026-04-16 11:31:12,292 | INFO    | [MGC] Yahoo 1m: 2231 bars  last=4813.2998
+2026-04-16 11:31:12,306 | INFO    | [MGC] Bar 2 | 18:20 UTC | close=4813.2998  ATR=2.1305  RSI=60.2  bal=$10000.00
+2026-04-16 11:31:12,307 | INFO    | [MGC] Regime: regime OK (ATR pct=12)
+2026-04-16 11:31:12,415 | INFO    | [MGC] Signal: FLAT   P(long)=0.508  P(short)=0.492  P(flat)=0.000  conf=0.508
+2026-04-16 11:31:12,568 | INFO    | [MES] Yahoo 1m: 2219 bars  last=7068.0000
+2026-04-16 11:31:12,587 | INFO    | [MES] Bar 2 | 18:20 UTC | close=7068.0000  ATR=2.8609  RSI=51.9  bal=$10000.00
+2026-04-16 11:31:12,593 | INFO    | [MES] Regime: regime OK (ATR pct=62)
+2026-04-16 11:31:12,665 | INFO    | [MES] Signal: FLAT   P(long)=0.507  P(short)=0.493  P(flat)=0.000  conf=0.507
+2026-04-16 11:35:18,758 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:35:18,758 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:35:18,759 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:36:12,062 | INFO    | [MBT] Coinbase: 350 bars fetched
+2026-04-16 11:36:12,097 | INFO    | [MBT] Labels: long=54.3% short=45.7% flat=0.0%  target=0.0300%  lookahead=3 bars
+2026-04-16 11:36:12,097 | INFO    | [MBT] Two-sided paths: 173  first-touch LONG=46  first-touch SHORT=37  same-bar resolved=90  same-bar flat=0
+2026-04-16 11:36:12,101 | INFO    | [MBT] Training on 328 samples  long=54.3% short=45.7% flat=0.0%
+2026-04-16 11:36:14,105 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      1.000     0.022     0.043        45
+           1      0.551     1.000     0.711        54
+
+    accuracy                          0.556        99
+   macro avg      0.776     0.511     0.377        99
+weighted avg      0.755     0.556     0.407        99
+
+2026-04-16 11:36:14,617 | INFO    | Model saved -> model_mbt.pkl
+2026-04-16 11:36:14,618 | INFO    | [MBT] Done.
+2026-04-16 11:36:14,620 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:36:14,621 | INFO    | [MGC] Trying Yahoo 5m 60d...
+2026-04-16 11:36:15,303 | INFO    | [MGC] Got 13652 bars (5m 60d)
+2026-04-16 11:36:16,432 | INFO    | [MGC] Labels: long=50.5% short=49.4% flat=0.0%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:36:16,432 | INFO    | [MGC] Two-sided paths: 10509  first-touch LONG=1198  first-touch SHORT=1194  same-bar resolved=8114  same-bar flat=3
+2026-04-16 11:36:16,437 | INFO    | [MGC] Training on 13630 samples  long=50.5% short=49.4% flat=0.0%
+2026-04-16 11:36:16,439 | WARNING | Using 2-fold sigmoid calibration due to scarce class counts: {1: 4803, -1: 4736, 0: 2}
+2026-04-16 11:36:18,102 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.510     0.184     0.270      2002
+           0      0.000     0.000     0.000         1
+           1      0.514     0.830     0.635      2086
+
+    accuracy                          0.514      4089
+   macro avg      0.341     0.338     0.302      4089
+weighted avg      0.512     0.514     0.456      4089
+
+2026-04-16 11:36:18,492 | INFO    | Model saved -> model_mgc.pkl
+2026-04-16 11:36:18,495 | INFO    | [MGC] Done.
+2026-04-16 11:36:18,495 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:36:18,499 | INFO    | [MES] Trying Yahoo 5m 60d...
+2026-04-16 11:36:18,962 | INFO    | [MES] Got 13703 bars (5m 60d)
+2026-04-16 11:36:21,488 | INFO    | [MES] Labels: long=50.0% short=50.0% flat=0.0%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:36:21,489 | INFO    | [MES] Two-sided paths: 11754  first-touch LONG=724  first-touch SHORT=674  same-bar resolved=10352  same-bar flat=4
+2026-04-16 11:36:21,493 | INFO    | [MES] Training on 13681 samples  long=50.0% short=50.0% flat=0.0%
+2026-04-16 11:36:21,495 | WARNING | Skipping probability calibration due to scarce class counts: {-1: 4823, 1: 4752, 0: 1}
+2026-04-16 11:36:22,508 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.488     0.623     0.547      2011
+           0      0.000     0.000     0.000         3
+           1      0.506     0.373     0.430      2091
+
+    accuracy                          0.495      4105
+   macro avg      0.332     0.332     0.326      4105
+weighted avg      0.497     0.495     0.487      4105
+
+2026-04-16 11:36:22,596 | INFO    | High-confidence directional calls: 83  WR=51.8%
+2026-04-16 11:36:22,725 | INFO    | Model saved -> model_mes.pkl
+2026-04-16 11:36:22,729 | INFO    | [MES] Done.
+2026-04-16 11:36:22,729 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:40:16,989 | INFO    | === TRAINING ALL INSTRUMENTS ===
+2026-04-16 11:40:16,990 | INFO    | --- Training MBT (Micro Bitcoin) ---
+2026-04-16 11:40:16,991 | INFO    | [MBT] Fetching from Coinbase (1-min, ~14 days)...
+2026-04-16 11:41:12,496 | INFO    | [MBT] Coinbase: 350 bars fetched
+2026-04-16 11:41:12,496 | ERROR   | [MBT] Could not get enough training data (350 bars < 5000) — skipping.
+2026-04-16 11:41:12,503 | INFO    | --- Training MGC (Micro Gold (10 oz)) ---
+2026-04-16 11:41:12,504 | INFO    | [MGC] Trying Yahoo 5m 60d...
+2026-04-16 11:41:13,083 | INFO    | [MGC] Got 13653 bars (5m 60d)
+2026-04-16 11:41:13,121 | INFO    | [MGC] Labels: long=20.4% short=20.0% flat=59.6%  target=0.0200%  lookahead=3 bars
+2026-04-16 11:41:13,121 | INFO    | [MGC] Two-sided paths: 10510  first-touch LONG=1198  first-touch SHORT=1194  same-bar resolved=0  same-bar flat=8118
+2026-04-16 11:41:13,124 | INFO    | [MGC] Training on 13631 samples  long=20.4% short=20.0% flat=59.6%
+2026-04-16 11:41:15,893 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.333     0.019     0.036       833
+           0      0.598     0.989     0.745      2424
+           1      0.312     0.012     0.023       833
+
+    accuracy                          0.592      4090
+   macro avg      0.415     0.340     0.268      4090
+weighted avg      0.486     0.592     0.454      4090
+
+2026-04-16 11:41:16,487 | INFO    | Model saved -> model_mgc.pkl
+2026-04-16 11:41:16,487 | INFO    | [MGC] Done.
+2026-04-16 11:41:16,489 | INFO    | --- Training MES (Micro S&P 500) ---
+2026-04-16 11:41:16,492 | INFO    | [MES] Trying Yahoo 5m 60d...
+2026-04-16 11:41:16,811 | INFO    | [MES] Got 13704 bars (5m 60d)
+2026-04-16 11:41:16,855 | INFO    | [MES] Labels: long=12.7% short=11.6% flat=75.7%  target=0.0050%  lookahead=3 bars
+2026-04-16 11:41:16,855 | INFO    | [MES] Two-sided paths: 11755  first-touch LONG=724  first-touch SHORT=674  same-bar resolved=0  same-bar flat=10357
+2026-04-16 11:41:16,859 | INFO    | [MES] Training on 13682 samples  long=12.7% short=11.6% flat=75.7%
+2026-04-16 11:41:19,674 | INFO    | 
+              precision    recall  f1-score   support
+
+          -1      0.200     0.004     0.008       511
+           0      0.740     0.992     0.848      3011
+           1      0.311     0.033     0.059       583
+
+    accuracy                          0.733      4105
+   macro avg      0.417     0.343     0.305      4105
+weighted avg      0.612     0.733     0.631      4105
+
+2026-04-16 11:41:20,223 | INFO    | Model saved -> model_mes.pkl
+2026-04-16 11:41:20,227 | INFO    | [MES] Done.
+2026-04-16 11:41:20,227 | INFO    | === TRAINING COMPLETE ===
+2026-04-16 11:42:04,457 | INFO    | === PAPER MODE — Multi-Instrument Futures Bot ===
+2026-04-16 11:42:04,457 | INFO    | Instruments: ['MBT', 'MGC', 'MES']
+2026-04-16 11:42:05,226 | INFO    | Bot running. Ctrl+C to stop.
+
+2026-04-16 11:42:05,638 | INFO    | [MBT] Coinbase: 349 bars  last=74510.03
+2026-04-16 11:42:05,654 | INFO    | [MBT] Bar 1 | 18:38 UTC | close=74510.0300  ATR=59.2454  RSI=62.4  bal=$10000.00
+2026-04-16 11:42:05,654 | INFO    | [MBT] Regime: regime OK (ATR pct=1)
+2026-04-16 11:42:06,020 | INFO    | [MBT] Signal: LONG   pred=1  P(long)=0.557  P(short)=0.443  P(flat)=0.000  conf=0.557  floor=0.540  edge=0.040
+2026-04-16 11:42:06,021 | INFO    | [MBT] Conf: 0.557 vs threshold 0.580
+2026-04-16 11:42:06,023 | INFO    | [MBT] Trend: trend OK (gap=0.05%)
+2026-04-16 11:42:06,515 | INFO    | [MBT] LONG x2  entry=74510.0300  SL=74395.0300 (23 tks $23.00)  TP=74740.0300 (46 tks $46.00)  risk_budget=$100.00  net_TP=+$41.32  fee=$4.68
+2026-04-16 11:42:07,150 | INFO    | [MGC] Yahoo 1m: 2242 bars  last=4808.2998
+2026-04-16 11:42:07,164 | INFO    | [MGC] Bar 1 | 18:31 UTC | close=4808.2998  ATR=1.7725  RSI=42.3  bal=$10000.00
+2026-04-16 11:42:07,165 | INFO    | [MGC] Regime: regime OK (ATR pct=3)
+2026-04-16 11:42:07,543 | INFO    | [MGC] Signal: FLAT   pred=0  P(long)=0.310  P(short)=0.339  P(flat)=0.351  conf=0.339  floor=0.530  edge=0.030
+2026-04-16 11:42:07,711 | INFO    | [MES] Yahoo 1m: 2230 bars  last=7063.2500
+2026-04-16 11:42:07,728 | INFO    | [MES] Bar 1 | 18:31 UTC | close=7063.2500  ATR=2.8139  RSI=48.8  bal=$10000.00
+2026-04-16 11:42:07,728 | INFO    | [MES] Regime: regime OK (ATR pct=61)
+2026-04-16 11:42:08,495 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.207  P(short)=0.161  P(flat)=0.632  conf=0.207  floor=0.530  edge=0.030
+2026-04-16 11:43:13,746 | INFO    | [MBT] Coinbase: 349 bars  last=74510.03
+2026-04-16 11:43:13,760 | INFO    | [MBT] Bar 2 | 18:38 UTC | close=74510.0300  ATR=59.2454  RSI=62.4  bal=$10000.00
+2026-04-16 11:43:13,760 | INFO    | [MBT] Position open — waiting.
+2026-04-16 11:43:13,898 | INFO    | [MGC] Yahoo 1m: 2243 bars  last=4810.2998
+2026-04-16 11:43:13,913 | INFO    | [MGC] Bar 2 | 18:32 UTC | close=4810.2998  ATR=1.8602  RSI=51.8  bal=$10000.00
+2026-04-16 11:43:13,913 | INFO    | [MGC] Regime: regime OK (ATR pct=6)
+2026-04-16 11:43:14,353 | INFO    | [MGC] Signal: FLAT   pred=0  P(long)=0.329  P(short)=0.308  P(flat)=0.363  conf=0.329  floor=0.530  edge=0.030
+2026-04-16 11:43:14,513 | INFO    | [MES] Yahoo 1m: 2231 bars  last=7065.0000
+2026-04-16 11:43:14,530 | INFO    | [MES] Bar 2 | 18:32 UTC | close=7065.0000  ATR=2.7914  RSI=53.2  bal=$10000.00
+2026-04-16 11:43:14,531 | INFO    | [MES] Regime: regime OK (ATR pct=57)
+2026-04-16 11:43:14,889 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.221  P(short)=0.179  P(flat)=0.600  conf=0.221  floor=0.530  edge=0.030
+2026-04-16 11:44:19,554 | INFO    | [MBT] Coinbase: 349 bars  last=74510.03
+2026-04-16 11:44:19,570 | INFO    | [MBT] Bar 3 | 18:38 UTC | close=74510.0300  ATR=59.2454  RSI=62.4  bal=$10000.00
+2026-04-16 11:44:19,570 | INFO    | [MBT] Position open — waiting.
+2026-04-16 11:44:19,768 | INFO    | [MGC] Yahoo 1m: 2243 bars  last=4810.2998
+2026-04-16 11:44:19,785 | INFO    | [MGC] Bar 3 | 18:32 UTC | close=4810.2998  ATR=1.8602  RSI=51.8  bal=$10000.00
+2026-04-16 11:44:19,785 | INFO    | [MGC] Regime: regime OK (ATR pct=6)
+2026-04-16 11:44:20,131 | INFO    | [MGC] Signal: FLAT   pred=0  P(long)=0.329  P(short)=0.308  P(flat)=0.363  conf=0.329  floor=0.530  edge=0.030
+2026-04-16 11:44:20,312 | INFO    | [MES] Yahoo 1m: 2232 bars  last=7066.2500
+2026-04-16 11:44:20,329 | INFO    | [MES] Bar 3 | 18:33 UTC | close=7066.2500  ATR=2.7885  RSI=56.2  bal=$10000.00
+2026-04-16 11:44:20,329 | INFO    | [MES] Regime: regime OK (ATR pct=57)
+2026-04-16 11:44:20,675 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.199  P(short)=0.202  P(flat)=0.598  conf=0.202  floor=0.530  edge=0.030
+2026-04-16 11:45:25,610 | INFO    | [MBT] Coinbase: 349 bars  last=74510.03
+2026-04-16 11:45:25,626 | INFO    | [MBT] Bar 4 | 18:38 UTC | close=74510.0300  ATR=59.2454  RSI=62.4  bal=$10000.00
+2026-04-16 11:45:25,626 | INFO    | [MBT] Position open — waiting.
+2026-04-16 11:45:25,796 | INFO    | [MGC] Yahoo 1m: 2245 bars  last=4809.7002
+2026-04-16 11:45:25,814 | INFO    | [MGC] Bar 4 | 18:34 UTC | close=4809.7002  ATR=1.7468  RSI=49.1  bal=$10000.00
+2026-04-16 11:45:25,815 | INFO    | [MGC] Regime: regime OK (ATR pct=1)
+2026-04-16 11:45:26,208 | INFO    | [MGC] Signal: FLAT   pred=-1  P(long)=0.371  P(short)=0.422  P(flat)=0.207  conf=0.422  floor=0.530  edge=0.030
+2026-04-16 11:45:26,360 | INFO    | [MES] Yahoo 1m: 2233 bars  last=7066.5000
+2026-04-16 11:45:26,376 | INFO    | [MES] Bar 4 | 18:34 UTC | close=7066.5000  ATR=2.7143  RSI=56.8  bal=$10000.00
+2026-04-16 11:45:26,377 | INFO    | [MES] Regime: regime OK (ATR pct=48)
+2026-04-16 11:45:26,725 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.219  P(short)=0.175  P(flat)=0.606  conf=0.219  floor=0.530  edge=0.030
+2026-04-16 11:46:31,654 | INFO    | [MBT] Coinbase: 349 bars  last=74510.03
+2026-04-16 11:46:31,669 | INFO    | [MBT] Bar 5 | 18:38 UTC | close=74510.0300  ATR=59.2454  RSI=62.4  bal=$10000.00
+2026-04-16 11:46:31,669 | INFO    | [MBT] Position open — waiting.
+2026-04-16 11:46:31,883 | INFO    | [MGC] Yahoo 1m: 2246 bars  last=4808.7002
+2026-04-16 11:46:31,899 | INFO    | [MGC] Bar 5 | 18:35 UTC | close=4808.7002  ATR=1.7291  RSI=44.8  bal=$10000.00
+2026-04-16 11:46:31,900 | INFO    | [MGC] Regime: regime OK (ATR pct=1)
+2026-04-16 11:46:32,318 | INFO    | [MGC] Signal: FLAT   pred=-1  P(long)=0.338  P(short)=0.343  P(flat)=0.319  conf=0.343  floor=0.530  edge=0.030
+2026-04-16 11:46:32,469 | INFO    | [MES] Yahoo 1m: 2234 bars  last=7066.0000
+2026-04-16 11:46:32,486 | INFO    | [MES] Bar 5 | 18:35 UTC | close=7066.0000  ATR=2.6276  RSI=55.2  bal=$10000.00
+2026-04-16 11:46:32,487 | INFO    | [MES] Regime: regime OK (ATR pct=32)
+2026-04-16 11:46:32,867 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.219  P(short)=0.189  P(flat)=0.592  conf=0.219  floor=0.530  edge=0.030
+2026-04-16 11:47:34,758 | INFO    | [MBT] Intrabar TP @ $74774.4150
+2026-04-16 11:47:34,760 | INFO    | [MBT] Trade | LONG  Net=$41.32  WIN
+2026-04-16 11:47:37,155 | INFO    | [MBT] Coinbase: 349 bars  last=74560.21
+2026-04-16 11:47:37,169 | INFO    | [MBT] Bar 6 | 18:43 UTC | close=74560.2100  ATR=55.4683  RSI=64.3  bal=$10041.32
+2026-04-16 11:47:37,169 | INFO    | [MBT] Regime: regime OK (ATR pct=1)
+2026-04-16 11:47:37,685 | INFO    | [MBT] Signal: LONG   pred=1  P(long)=0.557  P(short)=0.443  P(flat)=0.000  conf=0.557  floor=0.540  edge=0.040
+2026-04-16 11:47:37,685 | INFO    | [MBT] Conf: 0.557 vs threshold 0.580
+2026-04-16 11:47:37,688 | INFO    | [MBT] Trend: trend OK (gap=0.08%)
+2026-04-16 11:47:38,451 | INFO    | [MBT] LONG x2  entry=74560.2100  SL=74450.2100 (22 tks $22.00)  TP=74780.2100 (44 tks $44.00)  risk_budget=$100.41  net_TP=+$39.32  fee=$4.68
+2026-04-16 11:47:38,610 | INFO    | [MGC] Yahoo 1m: 2247 bars  last=4809.6001
+2026-04-16 11:47:38,646 | INFO    | [MGC] Bar 6 | 18:36 UTC | close=4809.6001  ATR=1.6842  RSI=49.1  bal=$10000.00
+2026-04-16 11:47:38,647 | INFO    | [MGC] Regime: regime OK (ATR pct=1)
+2026-04-16 11:47:39,072 | INFO    | [MGC] Signal: FLAT   pred=1  P(long)=0.394  P(short)=0.388  P(flat)=0.218  conf=0.394  floor=0.530  edge=0.030
+2026-04-16 11:47:39,225 | INFO    | [MES] Yahoo 1m: 2235 bars  last=7066.7500
+2026-04-16 11:47:39,241 | INFO    | [MES] Bar 6 | 18:36 UTC | close=7066.7500  ATR=2.5827  RSI=57.1  bal=$10000.00
+2026-04-16 11:47:39,242 | INFO    | [MES] Regime: regime OK (ATR pct=31)
+2026-04-16 11:47:39,678 | INFO    | [MES] Signal: FLAT   pred=0  P(long)=0.199  P(short)=0.202  P(flat)=0.598  conf=0.202  floor=0.530  edge=0.030
